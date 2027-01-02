@@ -2,12 +2,15 @@
 
 Permanent memory for AI agents. A 464-token prompt, a script, plug and play.
 
+A fork of [VictorTaelin/OptMem](https://github.com/VictorTaelin/OptMem) that adds
+one memory shared by [several machines](#several-machines).
+
 ![how OptMem works](anim/optmem.gif)
 
 ## Install
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/VictorTaelin/OptMem/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/gabriel-moresco/OptMem/main/install.sh | sh
 ```
 
 It prints a `## Memory` block. Paste that at the top of your agent's
@@ -68,7 +71,7 @@ that is always on, and install OptMem there as above. Then, on each other machin
 
 ```sh
 ssh me@host true    # must work without asking anything
-curl -fsSL https://raw.githubusercontent.com/VictorTaelin/OptMem/main/install.sh | sh -s -- me@host
+curl -fsSL https://raw.githubusercontent.com/gabriel-moresco/OptMem/main/install.sh | sh -s -- me@host
 ```
 
 Every command works as before, and all machines share one memory. There,
